@@ -25,7 +25,6 @@ class Program
         int number = int.Parse(input);
 
         string result = FizzBuzz(number);
-
         Console.WriteLine($"Your answer is: {result}"); 
     }
 }
